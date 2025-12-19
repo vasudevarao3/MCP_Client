@@ -1,1 +1,7 @@
 fastmcp
+langchain
+langchain-openai
+langchain-mcp-adapters
+python-dotenv
+streamlit 
+
